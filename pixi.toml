@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Alex Corbett <alex.corbett48@gmail.com>"]
+channels = ["conda-forge"]
+name = "advent-of-code-2026"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.14.*"
+numpy = ">=2.5.5,<3"
